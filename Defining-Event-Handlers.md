@@ -16,11 +16,14 @@ public class CustomerRegisteredEventHandler : IEventHandler<CustomerRegisteredEv
 
    public Task Handle(CustomerRegisteredEvent event)
    {
+        // business logic here
        _logger.Log("Customer has been registed. {customerName}", event.RegisteredCustomer.Name);
    }
 }
 
 ```
+Right now we are just logging the given customer name, but one can do other stuff as well. 
+
 Just to highlight, one event can have as many as an event handler, and those all get called sequentially when the given event gets published. 
 
 
