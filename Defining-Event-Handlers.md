@@ -21,3 +21,7 @@ public class CustomerRegisteredEventHandler : IEventHandler<CustomerRegisteredEv
 }
 
 ```
+Just to highlight, one event can have as many as an event handler, and those all get called sequentially when the given event gets published. 
+
+
+
