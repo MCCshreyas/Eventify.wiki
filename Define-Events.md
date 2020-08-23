@@ -11,6 +11,8 @@ public class CustomerRegisteredEvent : Eventify.Event
 {
    private Customer _newCustomer;
 
+   public Customer RegisteredCustomer = get => _newCustomer;
+
    public CustomerRegisteredEvent(Customer newlyRegisteredCustomer)
    {
       _newCustomer = newlyRegisteredCustomer;
