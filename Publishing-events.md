@@ -35,6 +35,9 @@ namespace CustomerApp.Controllers
 }
 
 ```
+As you can see above `IEventPublisher` has one method `Publish` which takes the only parameter which is nothing but the event which has to be published. 
+
+Behind the scenes, the publish method will find all the EventHandlers for the given event and call their `Handle` method by passing current event object as an parameter which in this case is `customer` object.
 
 
 
