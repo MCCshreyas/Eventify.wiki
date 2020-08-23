@@ -1,6 +1,6 @@
-After creating an event and their corresponding event handler, it's now time to publish those events.
+After creating an [event ](https://github.com/MCCshreyas/Eventify/wiki/Define-Events)and their corresponding [event handler](https://github.com/MCCshreyas/Eventify/wiki/Defining-Event-Handlers), it's now time to publish those events.
 
-When you register Eventify to DI container, by default it automatically registers InMemoryEventDispatcher to the container of given `IEventPublisher` abstraction. We will see how to publish event with InMemoryEventDispatcher. 
+When you [register Eventify to DI container](https://github.com/MCCshreyas/Eventify/wiki/Eventify-integration-with-ASP.NET-Core), by default it automatically registers `InMemoryEventDispatcher` to the container of given `IEventPublisher` abstraction. We will see how to publish event with InMemoryEventDispatcher. 
 
 Consider the following simple controller code. 
 
@@ -29,7 +29,8 @@ namespace CustomerApp.Controllers
             
             // publishing the CustomerRegisteredEvent with register customer.
             _eventPublisher.Publish(new CustomerRegisteredEvent(customer));
-            return Content("Hello World");
+
+            return Json(new { Message = "Customer registered successfully." });
         }
     }
 }
