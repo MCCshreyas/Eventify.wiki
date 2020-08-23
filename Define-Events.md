@@ -25,4 +25,4 @@ Event can also take parameters for their task. In the above example, the Custome
 
 Now we have event in place, let's see how to declare the EventHandler for this event. 
 
-Declaring Event Handlers.
+[Defining Event Handlers](https://github.com/MCCshreyas/Eventify/wiki/Defining-Event-Handlers).
